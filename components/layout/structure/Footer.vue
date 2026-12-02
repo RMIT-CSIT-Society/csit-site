@@ -7,7 +7,7 @@
           <h2>Join us</h2>
           <p>
             It's free to become a member. As a
-            {{ new Date().getFullYear() }} RMIT CSIT Member, you’ll be invited
+            2027 RMIT CSIT Member, you’ll be invited
             to attend our events.
           </p>
 
