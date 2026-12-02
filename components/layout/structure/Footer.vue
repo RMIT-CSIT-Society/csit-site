@@ -21,7 +21,7 @@
             </NuxtLink>
             <NuxtLink 
               class="button" 
-              to="https://forms.office.com/r/ZPee0vb05p"
+              to="https://forms.cloud.microsoft/r/4WEjJxu4wF"
               target="_blank"
               external>
               Join our committee
