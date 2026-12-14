@@ -12,14 +12,12 @@
           x: '4vw',
           y: '10vh',
         }"
-        style="min-width: 900px; min-height: 600px; width: 52vw; height: 79vh"
+        style="min-width: 900px; min-height: 600px; width: 40vw; height: 82vh"
         v-if="members"
       >
         <template v-if="theTeamCurrentTab === DISPLAY_YEAR">
-          <pre id="the-team-heading">
-            {{ theTeamHeading }}
-          </pre>
-          <p>(Use your mouse)</p>
+          <pre id="the-team-heading">{{ theTeamHeading.trim() }}</pre>
+          <!-- <p>(Use your mouse)</p> -->
         </template>
 
         <div
@@ -144,7 +142,7 @@ const { yearToMembersMap, theTeamTabs } = useYearToMembersMap(members);
 }
 
 .catergorised-members {
-  margin-top: 1em;
+  margin-top: 0em;
   gap: 3em;
   display: flex;
 

@@ -60,7 +60,7 @@ onMounted(() => {
 
   const gridMaterial = grid.material as THREE.Material;
   gridMaterial.transparent = true;
-  gridMaterial.opacity = 0.3;
+  gridMaterial.opacity = 0.5;
 
   scene.add(grid);
 
