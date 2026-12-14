@@ -107,7 +107,7 @@ function onMouseUp() {
     flex: 1;
     font-family: "Space Mono", monospace;
     line-height: 100%;
-    padding: 40px 30px;
+    padding: 30px 30px;
     background: rgba(25, 25, 37, 0.5);
     border-radius: 0 0 5px 5px;
     overflow-y: auto;
