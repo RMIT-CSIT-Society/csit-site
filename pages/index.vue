@@ -578,7 +578,7 @@ section {
     //background: rgba(178, 34, 34, 0.136);
     outline-width: 3em;
     outline-offset: -2em;
-    outline-offset: #ffeaea;
+    outline-color: #ffeaea;
   }
 }
 

@@ -5,8 +5,7 @@
         <TresCanvas preset="realistic" window-size>
           <TresPerspectiveCamera :position="[0, 10, 110]" />
           <MouseParallax :factor="5" :ease="3" />
-          <ScrollControls v-model="progress" :distance="45" htmlScroll />
-          <Stars :radius="50" />
+          <Stars :radius="150" :count="15000" />
           <TresAmbientLight :intensity="1" />
         </TresCanvas>
       </div>
@@ -277,6 +276,22 @@ function copyEmail() {
 
 #sponsor-list > div:nth-child(even) {
   align-self: flex-end;
+}
+
+#bit {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  pointer-events: none;
+  width: 100%;
+  height: 100dvh;
+  mix-blend-mode: luminosity;
+  opacity: 0.75;
+
+  * {
+    pointer-events: none !important;
+  }
 }
 
 #email-copy {
@@ -613,6 +628,7 @@ header {
   #bit-guy {
     display: none;
   }
+
   header {
     padding-top: 0vw;
     padding-bottom: 0vw;
