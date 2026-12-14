@@ -694,6 +694,7 @@ header {
         width: 100%;
         height: 100%;
         position: absolute;
+        z-index : 30;
 
         .loaded-home & {
           background: firebrick;
