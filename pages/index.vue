@@ -191,9 +191,6 @@ const bio = ref(
 
 useHead({
   title: "RMIT CSIT Society",
-  bodyAttrs: {
-    class: "home-page",
-  },
   meta: [
     {
       name: "description",
@@ -270,6 +267,9 @@ onUnmounted(() => {
   position: relative;
   width: 100%;
   height: 100%;
+  background : url("/img/ed-resume26.avif");
+  background-size : cover;
+  background-position : center 83%;
   &::after {
     content: "";
     position: absolute;
@@ -932,12 +932,4 @@ header {
     }
   }
 }
-</style>
-
-<style lang="scss">
-body.home-page footer {
-  background: url("/img/ed-resume26.avif");
-  background-size: cover;
-  background-position: center 83%;
-  }
 </style>
